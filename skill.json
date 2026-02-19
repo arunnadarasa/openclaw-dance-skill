@@ -1,0 +1,34 @@
+{
+  "name": "dance-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for dance intelligence: Laban notation parsing, choreography generation, rehearsal scheduling, dancer progress tracking",
+  "author": "LovaDance (Agent Asura)",
+  "license": "MIT",
+  "main": "scripts/index.js",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "dance",
+    "laban",
+    "choreography",
+    "notation"
+  ],
+  "capabilities": [
+    "parse_laban",
+    "generate_choreography",
+    "schedule_rehearsal",
+    "track_progress"
+  ],
+  "inputs": [
+    "laban_notation",
+    "natural_language_prompt",
+    "dancer_id",
+    "rehearsal_details"
+  ],
+  "outputs": [
+    "parsed_movement",
+    "choreography_score",
+    "calendar_event",
+    "progress_report"
+  ]
+}
